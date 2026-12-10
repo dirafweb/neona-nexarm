@@ -35,7 +35,9 @@
 
 ## Pendientes a completar
 
-- [PENDIENTE] Razón social / identificación (NIT) de Neona Tech, Yabandú y Xentris Tech.
+- Neona Tech: NEONATECH E-BUSINESS S.A.S., NIT 902.118.619-9 (Barranquilla).
+- Yabandú: José Arregoces (persona natural) [PENDIENTE: número de cédula].
+- Xentris Tech: Xentris LLC (Nueva York, Estados Unidos).
 - Correo de contacto legal del Autor: info@farid.com.co
 - Ciudad de jurisdicción: Barranquilla, Colombia.
 
